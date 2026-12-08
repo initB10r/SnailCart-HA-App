@@ -50,6 +50,9 @@ optional mit Siri/Alexa-Sprachsteuerung über eine separate API.
 - **Archivieren statt Löschen**: Gelöschte Produkte werden archiviert und aus dem
   Katalog ausgeblendet, bleiben aber für bestehende Listen-Artikel auflösbar.
   Admins blenden sie über den Schalter **„Archivierte anzeigen"** wieder ein.
+  Wird ein gelöschtes Produkt erneut hinzugefügt (über Produkte oder eine
+  Liste, per Barcode), kommt es **mit frischen Daten von Open Food Facts**
+  zurück in den Katalog, statt unsichtbar zu bleiben.
 - Ältere **Ad-hoc-Produkte** (vor 0.21.0 ausgeblendet angelegt) lassen sich über
   den Schalter **„Ad-hoc anzeigen"** weiterhin einblenden.
 - **Barcode-Scan** (native iOS BarcodeDetector + ZXing-Fallback) mit
@@ -57,7 +60,8 @@ optional mit Siri/Alexa-Sprachsteuerung über eine separate API.
 - Manueller EAN-Eingabe und Online-Suche.
 - **Open Food Facts / Open Beauty Facts / Open Products Facts**-Integration:
   Lookup über Barcode oder Online-Textsuche, deutsche Kategorien mit
-  automatischem Match gegen die eigenen Kategorien, Bild, Nutri-Score und
+  automatischem Match gegen die eigenen Kategorien, Bild (bevorzugt das
+  deutsche Vorderseitenfoto, also die aktuelle Verpackung), Nutri-Score und
   Nährwerte. Such-Ergebnisse sind auf Deutschland beschränkt.
 - Eigener OFF-Account zum **Beitragen** von Produkten (optional).
 

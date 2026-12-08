@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.26.2
+
+- **Produkte sind wieder führend, auch nach dem Löschen**: Wurde ein gelöschtes
+  Produkt erneut hinzugefügt, landete es unsichtbar im Archiv. Beim Anlegen über
+  „Produkte“ blieb es archiviert, beim Hinzufügen über eine Einkaufsliste hing
+  der Artikel an dem gelöschten Produkt, das in „Produkte“ nicht auftauchte.
+  Jetzt holt jedes erneute Hinzufügen das Produkt zurück in den Katalog.
+- Beim erneuten Scannen eines gelöschten Produkts werden **Bild, Name und
+  Nährwerte frisch von Open Food Facts** geholt und ins Produkt geschrieben,
+  statt der alten gespeicherten Daten.
+- **Aktuelles Produktfoto**: SnailCart nimmt bei Open Food Facts jetzt
+  bevorzugt das deutsche Vorderseitenfoto. Bisher kam oft das englische, das
+  noch die alte Verpackung zeigen kann (z. B. „My Veggie Hafer Natur“). Gilt
+  auch für „Von Open Food Facts aktualisieren“ und die Online-Suche.
+- Gibt es mehrere Produkte mit demselben Barcode, gewinnt das aktive und
+  zuletzt verwendete.
+- Ein Listenartikel kann nicht mehr auf ein nicht existierendes Produkt
+  verweisen.
+- Schlägt das Löschen eines Produkts fehl, zeigt die App jetzt eine
+  Fehlermeldung.
+
 ## 0.26.1
 
 - **Dashboard-Karte direkt einsatzbereit**: Beim Hinzufügen über „Karte
