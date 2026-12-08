@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.26.3
+
+- **Eigene Rückfrage vor dem Löschen**: Statt des Browser-Dialogs fragt
+  SnailCart jetzt in der App selbst nach („Abbrechen“ / „Löschen“). In der
+  Home-Assistant-App auf dem iPhone kam bisher oft nur ein Hinweis mit „OK“,
+  und das Löschen fand dann gar nicht statt. Gilt für Produkte, Artikel,
+  Listen, Speisekammern, Vorräte, Kategorien, Einheiten und den
+  HA-Schlüssel. Bei fremden Artikeln heißt der Knopf „Vormerken“.
+
 ## 0.26.2
 
 - **Produkte sind wieder führend, auch nach dem Löschen**: Wurde ein gelöschtes
